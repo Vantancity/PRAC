@@ -1,0 +1,14 @@
+[
+    {
+        "id": 1,
+        "username": "roman",
+        "password": "a665a45920422f9d417e4867efdc4fb8a04a1f3fff1fa07e998e86f7f7a27ae3",
+        "role": "user"
+    },
+    {
+        "id": 2,
+        "username": "й",
+        "password": "15f2ccabeb425c29c67317f181d744944e9c477d09fb42aacdbb4f64e1afcc3f",
+        "role": "user"
+    }
+]
